@@ -1,0 +1,14 @@
+{
+    "products": [],
+    "sales": [],
+    "transactions": [],
+    "expenses": [],
+    "contacts": [],
+    "services": [],
+    "settings": {
+        "name": "Hussain Enterprise",
+        "tin": "786-110-21-52-53",
+        "bin": "786-110-21-52-53",
+        "address": "Dhaka, Bangladesh"
+    }
+}

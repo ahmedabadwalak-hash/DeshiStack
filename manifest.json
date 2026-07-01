@@ -1,0 +1,16 @@
+{
+  "name": "DeshiStack",
+  "short_name": "DeshiStack",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#006a4e",
+  "description": "Bangladeshi Business Operating System",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3135/3135706.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
